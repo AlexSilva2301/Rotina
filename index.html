@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rotina PRO</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<h1>📅 Rotina PRO</h1>
+
+<div class="progress-container">
+    <div class="progress-bar" id="progressBar">0%</div>
+</div>
+
+<div class="alerta" id="mensagemAlerta"></div>
+
+<div class="botoes">
+    <button class="save" onclick="salvar()">Salvar</button>
+    <button class="export" onclick="exportar()">Exportar</button>
+    <button class="import" onclick="document.getElementById('arquivo').click()">Importar</button>
+    <button class="clear" onclick="limpar()">Limpar</button>
+</div>
+
+<input type="file" id="arquivo" hidden onchange="importar(event)">
+
+<div class="tabela-container">
+<table id="tabela">
+<thead>
+<tr>
+<th>Horário</th>
+<th>Seg</th>
+<th>Ter</th>
+<th>Qua</th>
+<th>Qui</th>
+<th>Sex</th>
+<th>Sáb</th>
+<th>Dom</th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+</div>
+
+<canvas id="grafico" height="100"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>

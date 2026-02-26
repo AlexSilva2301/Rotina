@@ -1,0 +1,101 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f6f9;
+    padding:20px;
+    text-align:center;
+    margin:0;
+}
+
+h1{
+    margin-bottom:10px;
+}
+
+.tabela-container{
+    overflow-x:auto;
+}
+
+table{
+    border-collapse:collapse;
+    width:100%;
+    min-width:900px;
+    background:white;
+    margin-top:20px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+th,td{
+    border:1px solid #ddd;
+    padding:6px;
+    text-align:center;
+}
+
+th{
+    background:#4CAF50;
+    color:white;
+}
+
+input[type="text"]{
+    width:90%;
+    border:none;
+    text-align:center;
+    background:transparent;
+    outline:none;
+}
+
+input[type="checkbox"]{
+    transform:scale(1.2);
+    cursor:pointer;
+}
+
+.progress-container{
+    width:100%;
+    background:#ddd;
+    border-radius:20px;
+    margin:20px 0;
+    overflow:hidden;
+}
+
+.progress-bar{
+    height:25px;
+    width:0%;
+    background:#4CAF50;
+    border-radius:20px;
+    line-height:25px;
+    font-weight:bold;
+    color:white;
+    transition:0.4s;
+}
+
+.alerta{
+    margin-top:10px;
+    font-weight:bold;
+    font-size:18px;
+}
+
+button{
+    padding:10px 15px;
+    margin:5px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+button:hover{
+    opacity:0.85;
+    transform:scale(1.05);
+}
+
+.save{background:#4CAF50;color:white;}
+.clear{background:#e74c3c;color:white;}
+.export{background:#3498db;color:white;}
+.import{background:#9b59b6;color:white;}
+
+canvas{
+    margin-top:30px;
+    background:white;
+    padding:10px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
